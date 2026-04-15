@@ -1,0 +1,6 @@
+{
+  "name": "test Lab",
+  "description": "A high-end agentic laboratory for local LLM testing, fine-tuning, and automated gauntlet evaluation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

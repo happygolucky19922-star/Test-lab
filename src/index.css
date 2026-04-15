@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-neon-green: #00ff9d;
+  --color-neon-blue: #00d4ff;
+  --color-neon-purple: #bc13fe;
+  --color-neon-red: #ff3131;
+  
+  --color-glass-bg: rgba(15, 15, 20, 0.7);
+  --color-glass-border: rgba(255, 255, 255, 0.1);
+}
+
+@layer base {
+  body {
+    @apply bg-[#050508] text-slate-200 font-sans selection:bg-neon-green/30;
+    background-image: 
+      radial-gradient(at 0% 0%, rgba(0, 255, 157, 0.05) 0px, transparent 50%),
+      radial-gradient(at 100% 100%, rgba(188, 19, 254, 0.05) 0px, transparent 50%);
+    min-height: 100vh;
+  }
+}
+
+@utility glass {
+  @apply bg-glass-bg backdrop-blur-xl border border-glass-border;
+}
+
+@utility glass-card {
+  @apply glass rounded-2xl shadow-2xl transition-all duration-300;
+}
+
+@utility neon-glow-green {
+  box-shadow: 0 0 15px rgba(0, 255, 157, 0.3);
+}
+
+@utility neon-text-green {
+  @apply text-neon-green;
+  text-shadow: 0 0 10px rgba(0, 255, 157, 0.5);
+}
+
+@utility scrollbar-hide {
+  &::-webkit-scrollbar {
+    display: none;
+  }
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
